@@ -98,5 +98,10 @@
     "userId": "713ab681-df54-4195-acbf-b0926f1f7c83",
     "email": "exporterRegOnly@test.gov.uk",
     "organisationId": "48109418-53a0-4a4e-816f-77623e12d7f9"
+  },
+  {
+    "userId": "c0083abf-e775-40e8-9f04-d1cbf0149b31",
+    "email": "lsim@test.gov.uk",
+    "organisationId": "efdb07a5-3607-47b0-8a6a-06946b6a920b"
   }
 ]
